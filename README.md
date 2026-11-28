@@ -12,7 +12,7 @@ Battleboat Buildathon #01 is organised by [Frontier Machines](https://frontierma
 
 | Day | What happens |
 | --- | --- |
-| Fri 27 Nov 2026 | Kickoff, where the rules are published |
+| Fri 27 Nov 2026 | Kickoff, where version 1.0 of the rulebook is published |
 | Wed 2 Dec and Wed 9 Dec 2026 | Lab nights at the venue |
 | Fri 11 Dec 2026 | Test day |
 | Sun 13 Dec 2026 | Competition |
@@ -43,6 +43,31 @@ The kickoff video counts what existed on 20 November 2026, one day after the sta
 | 89 hours | Working hours the builder has before the competition |
 
 The last two rows are the reason the video says cut, re-plan, repeat. The plan needs more hours than the builder has, so every new draft has to drop or shorten work.
+
+## The second video, phase 2
+
+[![Last frame of the phase 2 video. It reads About to see a boat in the pool, Tallinn, 11 to 13 Dec.](media/phase2-poster.jpg)](https://youtu.be/wKu78a_C2sM)
+
+A click on the picture opens the second 30-second video on YouTube. It is named phase 2 as the second video of the series. The picture is the last frame of the video, and its dates run from the test day to the competition. The video tells what happened from 21 to 28 November 2026, and the same video is in this repository as the file [media/phase2.mp4](media/phase2.mp4).
+
+The organisers published their rulebook in two steps during those days. Version 0.9 came on 23 November and held the build rules. Version 1.0 came at the event kickoff on 27 November and added the competition format and the scoring.
+
+The video shows these numbers as they stood on 28 November 2026, nine days after the start. The work itself is kept in a private repository, and an export tool copies the approved parts of it into this public repository. The counts of tests on this page were taken in the private repository. Four of the numbers count the work, and two come from the organisers' rulebook.
+
+| Count | What it measures |
+| --- | --- |
+| 17 drafts | Versions of the build plan, up from 10 on 20 November |
+| 136 changes | Pull requests merged into the private repository since the start. A pull request is one set of changes |
+| 3,354 tests | Automated tests in the private repository, up from 1,133 on 20 November |
+| 7 orders | Orders of parts, placed on 25 and 26 November |
+| 250 euros | The most that the parts on the boat may cost, by the organisers' rulebook |
+| 1 cat cube | Every boat carries one small cube with a cat picture, and the other boat aims at it. By the rulebook a boat scores only when it hits the other boat's cube |
+
+The last two rows are the reason the video says that the plan changed. The cost cap changes the parts in the build plan, and the scoring changes what the simulator counts.
+
+The cap came with version 0.9 of the rulebook, and the parts on the boat were priced against it on 28 November, after the seven orders. When the video was made they came to 277 euros, which is 27 euros above the cap, so parts are cut or swapped for cheaper ones until the sum is 250 euros or less.
+
+In a match a boat scores by hitting the other boat. Until 27 November the simulator counted a hit anywhere on the other boat, and version 1.0 of the rulebook counts a hit only on the cube. The simulator was changed to the new rule on the same day. The matches recorded before that day were scored by the old rule, so they have to be played again under the new one.
 
 ## What is published and when
 
